@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF9F6;
+    color: #111111;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+}
+
+/* ----------------------------------------------------
+   SAAS METROPOLIS MONOCHROME HIGH-CONTRAST LIGHT LAYER
+   ---------------------------------------------------- */
+
+/* Force clean background on parent elements */
+html:not(.dark) body, 
+html:not(.dark) .min-h-screen.bg-\[\#070b0e\] {
+  background-color: #FAFAFA !important;
+  color: #111111 !important;
+}
+
+/* Standardize card containers inside the viewport (main) */
+html:not(.dark) main .bg-slate-900\/40, 
+html:not(.dark) main .bg-slate-900\/30, 
+html:not(.dark) main .bg-slate-950\/20, 
+html:not(.dark) main .bg-slate-950\/40, 
+html:not(.dark) main .bg-slate-950\/60,
+html:not(.dark) main .bg-slate-950\/25,
+html:not(.dark) main .bg-slate-900, 
+html:not(.dark) main .bg-slate-950,
+html:not(.dark) main .bg-slate-950\/90,
+html:not(.dark) main .bg-slate-900\/10 {
+  background-color: #FFFFFF !important;
+  border-color: #E4E4E7 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Dedicated Chat Bubbles for Light Mode Theme support */
+html:not(.dark) main .chat-bubble-user {
+  background-color: #ECFDF5 !important;
+  border-color: #A7F3D0 !important;
+  color: #064E3B !important;
+}
+html:not(.dark) main .chat-bubble-ai {
+  background-color: #F4F4F5 !important;
+  border-color: #E4E4E7 !important;
+  color: #18181B !important;
+}
+html:not(.dark) main .chat-bubble-ai * {
+  color: #18181B !important;
+}
+
+/* High contrast elements */
+html:not(.dark) main .text-white, 
+html:not(.dark) main .text-slate-100, 
+html:not(.dark) main .text-slate-200, 
+html:not(.dark) main h1, 
+html:not(.dark) main h2, 
+html:not(.dark) main h3, 
+html:not(.dark) main h4 {
+  color: #0F0F0F !important;
+}
+
+/* Clean secondary gray details */
+html:not(.dark) main .text-slate-400, 
+html:not(.dark) main .text-slate-300, 
+html:not(.dark) main .text-slate-500,
+html:not(.dark) main .text-teal-400 {
+  color: #71717A !important;
+}
+
+/* Accents using subtle crop emerald green */
+html:not(.dark) main .text-emerald-400,
+html:not(.dark) main .text-emerald-500 {
+  color: #10B981 !important; /* Pristine organic green */
+}
+
+/* Card and divider lines */
+html:not(.dark) main .border-slate-800, 
+html:not(.dark) main .border-slate-900, 
+html:not(.dark) main .border-slate-900\/60,
+html:not(.dark) main .border-slate-800\/80,
+html:not(.dark) main .border-slate-850,
+html:not(.dark) main .border-b.border-slate-800\/80 {
+  border-color: #E5E7EB !important;
+}
+
+/* Input boxes & fields in the primary content viewport */
+html:not(.dark) main input[type="text"], 
+html:not(.dark) main input[type="number"], 
+html:not(.dark) main select, 
+html:not(.dark) main textarea {
+  background-color: #FFFFFF !important;
+  border: 1px solid #D4D4D8 !important;
+  color: #111111 !important;
+  border-radius: 12px !important;
+  font-size: 13px !important;
+  transition: all 0.2s ease;
+}
+
+html:not(.dark) main input[type="text"]:focus, 
+html:not(.dark) main select:focus,
+html:not(.dark) main textarea:focus {
+  border-color: #000000 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ----------------------------------------------------
+   VIEW COURSE BLACK PILL BUTTONS (STARK SAAS STYLE)
+   ---------------------------------------------------- */
+html:not(.dark) main button.bg-emerald-500,
+html:not(.dark) main .btn-primary, 
+html:not(.dark) main button[class*="bg-emerald-500"] {
+  background-color: #0F0F0F !important;
+  color: #FFFFFF !important;
+  border-radius: 9999px !important; /* Rounded pill style */
+  font-weight: 600 !important;
+  border: 1px solid #0F0F0F !important;
+  transition: all 0.2s ease !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
+
+html:not(.dark) main button.bg-emerald-500:hover,
+html:not(.dark) main .btn-primary:hover {
+  background-color: #27272A !important;
+  transform: translateY(-1px);
+}
+
+html:not(.dark) main button.border-slate-800,
+html:not(.dark) main button[class*="border-slate-800"] {
+  background-color: #FFFFFF !important;
+  border-color: #D4D4D8 !important;
+  color: #0F0F0F !important;
+  border-radius: 9999px !important;
+  transition: all 0.2s ease !important;
+}
+
+html:not(.dark) main button.border-slate-800:hover {
+  background-color: #F4F4F5 !important;
+  border-color: #0F0F0F !important;
+}
+
+/* ----------------------------------------------------
+   STICKY TOP HEADER / NAVBAR
+   ---------------------------------------------------- */
+html:not(.dark) header.sticky.top-0 {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-bottom: 1px solid #E4E4E7 !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+html:not(.dark) header.sticky.top-0 .text-white, 
+html:not(.dark) header.sticky.top-0 .text-slate-300, 
+html:not(.dark) header.sticky.top-0 p, 
+html:not(.dark) header.sticky.top-0 h1 {
+  color: #0F0F0F !important;
+}
+
+html:not(.dark) header.sticky.top-0 button.border-slate-800 {
+  background-color: #FFFFFF !important;
+  border-color: #D4D4D8 !important;
+  color: #0F0F0F !important;
+}
+
+/* Header bell dropdown and language toggle container */
+html:not(.dark) header .absolute, 
+html:not(.dark) header [class*="bg-slate-950"],
+html:not(.dark) header [class*="bg-slate-900"] {
+  background-color: #FFFFFF !important;
+  border-color: #E4E4E7 !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05) !important;
+}
+
+html:not(.dark) header .absolute *, 
+html:not(.dark) header [class*="bg-slate-950"] *,
+html:not(.dark) header [class*="bg-slate-900"] * {
+  color: #0F0F0F !important;
+}
+
+html:not(.dark) header .absolute .text-slate-400,
+html:not(.dark) header .absolute .text-slate-500 {
+  color: #71717A !important;
+}
+
+/* ----------------------------------------------------
+   CONTROL DOCK (LEFT SIDEBAR) — FIXED PURE BLACK
+   ---------------------------------------------------- */
+aside, 
+.fixed.lg\:hidden,
+div[class*="bg-slate-950\/90 text-slate-200 border-r"] {
+  background-color: #0F0F0F !important;
+}
+
+aside .text-white, 
+aside .text-slate-100, 
+aside .text-slate-200,
+aside span, aside p {
+  color: revert !important; /* bypass main overrides */
+}
+
+aside button[class*="hover:bg-slate-900"],
+aside button.bg-slate-800 {
+  border-radius: 12px !important;
+}
+
+/* Ensure progress indicator circle styles looks premium */
+.circular-progress {
+  stroke-dasharray: 283;
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+/* Custom micro scrollbar to fit layout precision */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F4F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A1A1AA;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "NEWGENFARM",
+  "description": "Enterprise-grade agritech peer-to-peer (P2P) e-commerce ecosystem empowering local farmers to list, negotiate, and sell produce directly to buyers safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
